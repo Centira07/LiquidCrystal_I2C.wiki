@@ -1,2 +1,5 @@
 # LiquidCrystal with I2C
 Welcome to the LiquidCrystal_I2C wiki. This project will create the library for the liquidcrystal with an I2C in C code compilable with AVR. 
+# Attachment to Arduino board
+![image](https://user-images.githubusercontent.com/123511269/230238278-085b3c9c-21f7-484d-a0dd-7ffd0eeedcf4.png)
+#Videos of code examples
